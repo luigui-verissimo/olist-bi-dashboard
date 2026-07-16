@@ -1,2 +1,15 @@
-nome tabelas.txt
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Dados brutos
 data/raw/
+
+# Arquivos temporários
+*.tmp
+
+# Arquivos de apoio
+nome tabelas.txt
